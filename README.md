@@ -1,6 +1,6 @@
 # Pig Bro
 
-This is a joke repo. It is a small 3D game about washing a pig with a hose, and it exists because the idea was funny. Do not expect clean code, tests or a roadmap.
+This is a joke repo. It is a small 3D game about washing a pig with a hose, and it exists because the idea was funny.
 
 ## What it is
 
